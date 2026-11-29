@@ -31,7 +31,6 @@ application:
 {{ end }}
   public_path:
     - /
-
   ingress:
     - protocol: tcp
       port: 6881
@@ -41,8 +40,8 @@ application:
       service: qbittorrentee
 services:
   qbittorrentee:
-    # upstream: czyt/qbittorrentee:5.2.4.10-r1
-    image: registry.lazycat.cloud/czyt/czyt/qbittorrentee:e82730ede1aa53cf
+    # upstream: czyt/qbittorrentee:5.3.1.10-r1
+    image: registry.lazycat.cloud/czyt/czyt/qbittorrentee:cfcdd1093deddf35
     environment:
       - TZ=Asia/Shanghai
       - WEBUIPORT=8080

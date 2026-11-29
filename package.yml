@@ -1,5 +1,5 @@
 package: community.lazycat.app.qbittorrentee
-version: 5.2.410
+version: 5.3.110
 name: qBittorrent Enhanced Edition
 description: "qBittorrent 社区增强版，多实例，每位用户拥有独立实例"
 min_os_version: 1.5.0
@@ -13,7 +13,6 @@ locales:
   en:
     name: "qBittorrent Enhanced Edition"
     description: "Multi-instance qBittorrent Enhanced Edition with a separate instance per user and auto-ban for Thunder/QQ/Baidu clients"
-
 permissions:
   required:
     - net.internet
