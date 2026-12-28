@@ -40,8 +40,8 @@ application:
       service: qbittorrentee
 services:
   qbittorrentee:
-    # upstream: czyt/qbittorrentee:5.3.1.10-r1
-    image: registry.lazycat.cloud/czyt/czyt/qbittorrentee:cfcdd1093deddf35
+    # upstream: czyt/qbittorrentee:5.3.2.10-r1
+    image: registry.lazycat.cloud/czyt/czyt/qbittorrentee:65c95d691d4891e7
     environment:
       - TZ=Asia/Shanghai
       - WEBUIPORT=8080
